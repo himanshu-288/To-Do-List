@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Complete project report",
+    "completed": false,
+    "priority": "high",
+    "created_at": "2026-04-15 09:30:00"
+  },
+  {
+    "id": 2,
+    "title": "Buy groceries",
+    "completed": true,
+    "priority": "normal",
+    "created_at": "2026-04-15 10:00:00"
+  },
+  {
+    "id": 3,
+    "title": "Call dentist for appointment",
+    "completed": false,
+    "priority": "normal",
+    "created_at": "2026-04-15 10:15:00"
+  },
+  {
+    "id": 4,
+    "title": "Test Task",
+    "completed": false,
+    "priority": "high",
+    "created_at": "2026-04-15 19:28:58"
+  }
+]
